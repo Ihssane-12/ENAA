@@ -1,0 +1,245 @@
+.nav{
+    display:flex;
+    justify-content :space-between ;
+}
+
+
+
+h6{
+    margin-top: 5px;
+    width: 280px;
+}
+
+.nav{
+    display:flex;
+    justify-content :space-between ;
+}
+
+.Dnav{
+    display: flex;
+    flex-direction: row;
+}
+
+.disc{
+    padding-top:  26px;
+}
+
+
+
+.logo img ,h6{
+    width: 110px;
+}
+
+.hero {
+   position:relative;
+    height: 400px;
+    margin-top: 20px;
+    background-image: url("caption.jpg");
+    background-size: cover;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+
+.hero-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+}
+
+.hero-content p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+
+.search-box {
+    margin-top: 30px;
+    background: white;
+    border-radius: 50px;
+    
+    padding: 10px;
+   
+    max-width: 90%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 16px;
+    border-right: 1px solid #eee;
+}
+
+.search-box input:last-of-type {
+    border-right: none;
+}
+
+.search-box button {
+    border: none;
+    background: #008053; 
+    color: white;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.card1{
+    display: flex;
+    justify-content:space-between;
+}
+.Pcard1{
+    text-align: center;
+}
+
+
+
+
+.login-section {
+    background-color: #f3e8f7;
+    padding: 60px 20px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.login-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.login-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.login-section p {
+    margin-bottom: 30px;
+    font-size: 16px;
+    color: #555;
+}
+
+.login-section a {
+    color: #000;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.login-btn {
+    background-color: #000;
+    color: white;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #333;
+}
+
+
+.destinations-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.destinations-section h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.recommendations-link {
+    color: #888;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.destination-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 250px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.destination-card:hover {
+    transform: scale(1.05);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-card h3 {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 1024px) {
+    .destinations-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .card1 {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+}
